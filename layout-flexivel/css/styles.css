@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #a83e45;
+    color: white;
+    padding: 10px;
+}
+
+.container {
+    display: flex;
+    min-height: calc(100vh - 20px);
+    background-color: #262626;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.login {
+    width: 44%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    padding: 30px;
+}
+
+.logo {
+    width: 110px;
+}
+
+.formulario {
+    width: 100%;
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 26px;
+}
+
+.aviso {
+    font-size: 11px;
+    color: #c6c6c6;
+}
+
+.formulario > input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background-color: #242424;
+    color: white;
+    font-family: inherit;
+}
+
+.opcoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-weight: 700;
+    color: white;
+}
+
+.entrar {
+    background-color: #cf2638;
+}
+
+.formulario p {
+    font-size: 13px;
+    color: #b9b9b9;
+}
+
+.redes {
+    display: flex;
+    gap: 15px;
+}
+
+.redes button {
+    width: 50%;
+}
+
+.google {
+    background-color: white;
+    color: #333;
+}
+
+.xbox {
+    background-color: #4a9f49;
+}
+
+.imagem {
+    width: 56%;
+    background-image: url('../img/fundo.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+@media (max-width: 650px) {
+    .login {
+        width: 100%;
+    }
+
+    .imagem {
+        display: none;
+    }
+}
